@@ -1,0 +1,24 @@
+# IAR EWARM build output
+EWARM/Debug/
+EWARM/Release/
+EWARM/*.dep
+EWARM/*.pbd
+EWARM/*.pbi
+
+# IAR project user settings
+*.ewt
+*.dni
+*.wsdt
+*.crun
+settings/
+
+# Binary output
+*.out
+*.hex
+*.bin
+*.map
+*.lst
+
+# IAR backup files
+*.bak
+*~
